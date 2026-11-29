@@ -1,6 +1,6 @@
 ﻿asset_id,trade_date,close,volume,open_interest,data_source,data_status
-es,2026-11-27,7308.25,1165682,,yahoo,verified
-nq,2026-11-27,26765.0,628125,,yahoo,verified
+es,2026-11-27,7308.25,1165689,,yahoo,verified
+nq,2026-11-27,26765.0,628138,,yahoo,verified
 if,2026-11-27,4075.0,159665,191400.0,akshare_sina,verified
 hti,2026-11-27,3.563999891281128,4289216788,,yahoo,verified
 zn,2026-11-27,106.53125,1723790,,yahoo,verified
@@ -18,6 +18,6 @@ cl,2026-11-27,83.08000183105469,254754,,yahoo,verified
 brn,2026-11-27,90.83999633789062,40534,,yahoo,verified
 ng,2026-11-27,3.490999937057495,140284,,yahoo,warning
 dx,2026-11-27,104.01000213623047,0,,yahoo,verified
-zs,2026-11-27,1266.25,118969,,yahoo,warning
+zs,2026-11-27,1266.25,118969,,yahoo,verified
 btc,2026-11-28,59321.421875,13208591028,,yahoo,verified
 eth,2026-11-28,1645.990966796875,6809819797,,yahoo,verified
