@@ -1,6 +1,6 @@
 ﻿asset_id,trade_date,close,volume,open_interest,data_source,data_status
 es,2026-12-04,7305.0,1843854,,yahoo,verified
-nq,2026-12-04,26937.75,885566,,yahoo,verified
+nq,2026-12-04,26937.75,885573,,yahoo,verified
 if,2026-12-04,3968.8,79692,153659.0,akshare_sina,verified
 hti,2026-12-04,3.378000020980835,2712688622,,yahoo,verified
 zn,2026-12-04,105.875,2480047,,yahoo,verified
